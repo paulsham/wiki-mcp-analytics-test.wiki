@@ -1,0 +1,1 @@
+Welcome! This wiki contains the complete analytics event tracking specification for our application. Product managers and data scientists maintain event definitions here, which are automatically transformed into formats that developers can query via Claude.
